@@ -1,0 +1,181 @@
+*{box-sizing: border-box;}
+body {background-color: #cecbd0;
+color : #333333;font-family: Arial, Helvetica, sans-serif; background-color: #f7f3fa;
+background-repeat: no-repeat;}
+
+
+header {background-color: #cecbd0;
+color: #db0000;background-image: url(images/logof.png); background-repeat:no-repeat; 
+line-height: 500%; background-position:left;
+ background-size: contain;}
+
+header h1 {
+        text-indent: 3em;
+
+        margin-bottom: 0;
+        margin-top: 0;
+    }
+
+
+
+
+
+nav{ text-align: center;
+margin-top:0;
+padding:0;
+font-weight: bolder;}
+
+nav ul { list-style-type: none;
+                   margin: 0;
+	   padding-left: 0;
+	   font-size: 1.2em; }
+nav a{text-decoration:none;}
+nav a:link{color:#f21414}
+nav a:hover{color: #666;}
+nav a:visited{color:#6633ff}
+nav li{border-bottom:1px solid #575656}
+
+footer{ background-color: #bab6bd;color:#db0000;text-align: center;
+font-size: 75%;; padding:1em;font-family:Georgia, 'Times New Roman', serif;font-style: italic;}
+
+
+h1{font-family: Georgia, 'Times New Roman',serif;}
+
+
+h2{ color: #db0000;font-family: Georgia, 'Times New Roman',serif;text-shadow:2px 2px 2px #666;}
+
+dt{color: #575656;}
+
+
+.name{color: #ff0000;}
+
+#address {color: #675d6e; font-size: 60%; }
+
+
+
+
+
+
+
+li{color:#575656}
+
+
+h3{ color: #5b5a5a;font-family: Georgia, 'Times New Roman',serif;}
+
+
+
+dd{color:#525151}
+
+
+
+
+#cover{   background-image: linear-gradient(to bottom, #fff,#ccccff);
+     border:1px solid #003;}
+
+      header h1{margin-bottom:0;text-indent:3em;margin-top:0;}
+
+#aboutmeimg{background-image:url(images/aboutme.jpg);
+height:300px;background-repeat:no-repeat;background-size:40% 250%;
+      
+background-position:center;}
+
+#educationimg{background-image:url(images/education.jpg);
+    height:300px;background-repeat:no-repeat;background-size:100% 100%;
+      
+    background-position:center;}
+
+    #hometownimg{background-image:url(images/hometown.jpg);
+        height:300px;background-repeat:no-repeat;background-size:100% 100%;
+      
+      
+        background-position:center;}
+
+        #sportsimg{background-image:url(images/sports.jpg);
+height:300px;background-repeat:no-repeat;background-size:40% 100%;
+      
+background-position:center;}
+
+#workplacesimg{background-image:url(images/workplaces.jpg);
+    height:300px;background-repeat:no-repeat;background-size:100% 100%;
+      
+    background-position:center;}
+
+
+
+
+
+   p{font-family: Georgia, 'Times New Roman',serif;text-shadow:2px 2px 2px #666;}
+   
+main{background-color:#fff;
+
+padding-left: 30px;
+overflow: auto;
+padding: 1px 20px 20px 20px;
+display:block;
+}
+table{ border:2px solid #575656; border-collapse:collapse 
+;}
+
+th{background-color:#CCCCff}
+
+td,th{border:2px solid#575656; text-align:center ;padding: 0.5em;}
+
+tr:nth-of-type(odd){background-color: #F7F3FA;}
+
+table{ border:2px solid #6633ff; border-collapse:collapse 
+;}
+
+th{background-color:#CCCCff}
+
+td,th{border:2px solid#6633ff; text-align:center ;padding: 0.5em;}
+
+tr:nth-of-type(odd){background-color: #F7F3FA;}
+
+
+iframe{ margin: 1em;}
+
+
+form{display:flex; flex-flow: column nowrap;}
+input,textarea{margin-bottom: 1em;}
+
+
+@media(min-width:1024px){
+
+      #cover{width: 80%;
+    margin: auto;box-shadow: 3px 3px 3px #333;
+    border: 1px solid #003;
+    display:grid;
+    grid-template-columns:180px auto;
+    grid-template-rows:auto;}
+
+
+
+
+
+ header{grid-row:1/2; grid-column:1/3;}
+    nav{grid-row:2/5; grid-column:1/2;}
+    div{grid-row:2/3;grid-column:2/3;}
+    main{grid-row:3/4; grid-column:2/3;}
+    footer{grid-row:4/5;grid-column:2/3;}
+   
+ section { float: left; 
+        width: 33%;
+		padding-left: 2em;
+		padding-right: 2em; }
+      nav{text-align: left;padding-left: 1em;}
+
+      nav li{border-bottom: 0px ;}
+
+      form{display:grid;grid-template-columns:6em 1fr;grid-gap:1e; grid-template-rows:auto;
+        width: 60%;}
+
+        input[ type="submit"]{ grid-column:2/3; width:10em}
+
+
+
+
+    }
+
+
+
+
